@@ -1,0 +1,58 @@
+[
+  {
+    "uid": "8566935160",
+    "password": "shazz_jOWsJmwm",
+    "account_id": "19428294325",
+    "name": "shazz_331315",
+    "region": "IND",
+    "server": "INDIA",
+    "level": 2,
+    "ip": "27.61.232.125",
+    "device_id": "02-83c72adb-20e5-4c8e-abfe-72174c703858",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IjMiLCJ0eXAiOiJKV1QifQ.eyJhY2NvdW50X2lkIjoxOTQyODI5NDMyNSwibmlja25hbWUiOiJRZzFVUWtOblVGQlRDMVZUIiwibm90aV9yZWdpb24iOiJJTkQiLCJsb2NrX3JlZ2lvbiI6IklORCIsImV4dGVybmFsX2lkIjoiOGI3YjU0MjM5NzZlMTRhNTQ3YTJkMzc2MzZmMTc0ZmQiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTMyLjIxIiwiY2xpZW50X3ZlcnNpb25fY29kZSI6IjIwMTkxMjEyNjkiLCJlbXVsYXRvcl9zY29yZSI6MCwiaXNfZW11bGF0b3IiOmZhbHNlLCJjb3VudHJ5X2NvZGUiOiJSTyIsImV4dGVybmFsX3VpZCI6ODU2NjkzNTE2MCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjQsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjozLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1NSIsImV4cCI6MTc5NzI3MTgwN30.vn3WR18P6bXRSqbFKw0jkBTtXu2FtdLh7intJQkSO3g",
+    "date_created": "2026-12-14 05:10:10",
+    "clan_id": "3057537702"
+  },
+  {
+    "uid": "8566935172",
+    "password": "shazz_kofXIVFP",
+    "account_id": "19428294431",
+    "name": "shazz_802119",
+    "region": "IND",
+    "server": "INDIA",
+    "level": 2,
+    "ip": "223.178.159.138",
+    "device_id": "02-190fbb53-39a4-49c2-bc04-dbd03fddad64",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IjMiLCJ0eXAiOiJKV1QifQ.eyJhY2NvdW50X2lkIjoxOTQyODI5NDQzMSwibmlja25hbWUiOiJRZzFVUWtOblcxTlFDVlZmIiwibm90aV9yZWdpb24iOiJJTkQiLCJsb2NrX3JlZ2lvbiI6IklORCIsImV4dGVybmFsX2lkIjoiMjUzNDU3MWFlM2MxYjQ3MDlhZjNjYzQ4NWE0OTk3ZjMiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTMyLjIxIiwiY2xpZW50X3ZlcnNpb25fY29kZSI6IjIwMTkxMjEyNjkiLCJlbXVsYXRvcl9zY29yZSI6MCwiaXNfZW11bGF0b3IiOmZhbHNlLCJjb3VudHJ5X2NvZGUiOiJSTyIsImV4dGVybmFsX3VpZCI6ODU2NjkzNTE3MiwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjQsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjozLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1NSIsImV4cCI6MTc5NzI3MTgwOH0.Qk2j0aZz32Sij6xr9ZvD3EycbSIXEVQJTwn-RSAsgc0",
+    "date_created": "2026-12-14 05:10:12",
+    "clan_id": "3057537702"
+  },
+  {
+    "uid": "8566935185",
+    "password": "shazz_NHG9ZPML",
+    "account_id": "19428294439",
+    "name": "shazz_172193",
+    "region": "IND",
+    "server": "INDIA",
+    "level": 2,
+    "ip": "27.61.186.232",
+    "device_id": "02-432ebabe-5417-4870-89ef-ca4ff115eca1",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IjMiLCJ0eXAiOiJKV1QifQ.eyJhY2NvdW50X2lkIjoxOTQyODI5NDQzOSwibmlja25hbWUiOiJRZzFVUWtOblVsUlFDVjFWIiwibm90aV9yZWdpb24iOiJJTkQiLCJsb2NrX3JlZ2lvbiI6IklORCIsImV4dGVybmFsX2lkIjoiMzlhNDBkMzVlMmMwNzQ2YzZiYjM4MDBlMGYyZTA1MGEiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTMyLjIxIiwiY2xpZW50X3ZlcnNpb25fY29kZSI6IjIwMTkxMjEyNjkiLCJlbXVsYXRvcl9zY29yZSI6MCwiaXNfZW11bGF0b3IiOmZhbHNlLCJjb3VudHJ5X2NvZGUiOiJSTyIsImV4dGVybmFsX3VpZCI6ODU2NjkzNTE4NSwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjQsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjozLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1NSIsImV4cCI6MTc5NzI3MTgwOH0.Bef5cU8pOm_R-KFPIHKT0TBJdPiwTEFp-ZwE_U8C5Fo",
+    "date_created": "2026-12-14 05:10:12",
+    "clan_id": "3057537702"
+  },
+  {
+    "uid": "8566935184",
+    "password": "shazz_3jwDUsl5",
+    "account_id": "19428294425",
+    "name": "shazz_999244",
+    "region": "IND",
+    "server": "INDIA",
+    "level": 2,
+    "ip": "49.36.70.161",
+    "device_id": "02-f6c1ed6e-5abf-434d-8c37-d88a963eaaaf",
+    "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IjMiLCJ0eXAiOiJKV1QifQ.eyJhY2NvdW50X2lkIjoxOTQyODI5NDQyNSwibmlja25hbWUiOiJRZzFVUWtObldscGJDbEJTIiwibm90aV9yZWdpb24iOiJJTkQiLCJsb2NrX3JlZ2lvbiI6IklORCIsImV4dGVybmFsX2lkIjoiOGI5MGViNmUyMTE1YzY5YjZiMGE4OGZhMWNkODEwM2YiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjEuMTMyLjIxIiwiY2xpZW50X3ZlcnNpb25fY29kZSI6IjIwMTkxMjEyNjkiLCJlbXVsYXRvcl9zY29yZSI6MCwiaXNfZW11bGF0b3IiOmZhbHNlLCJjb3VudHJ5X2NvZGUiOiJSTyIsImV4dGVybmFsX3VpZCI6ODU2NjkzNTE4NCwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjQsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiNzQyOGIyNTNkZWZjMTY0MDE4YzYwNGExZWJiZmViZGYiLCJ1c2luZ192ZXJzaW9uIjozLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkIiwicmVsZWFzZV92ZXJzaW9uIjoiT0I1NSIsImV4cCI6MTc5NzI3MTgwOH0.fpV9uCRVq_0hfmXJaH50xAulycBI8rpZd7EolCPMX8k",
+    "date_created": "2026-12-14 05:10:12",
+    "clan_id": "3057537702"
+  }
+]
