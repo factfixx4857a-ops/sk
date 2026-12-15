@@ -2,3 +2,4 @@ aiohttp==3.11.11
 requests==2.32.3
 pycryptodome==3.21.0
 google-play-scraper
+httpx==0.28.1
