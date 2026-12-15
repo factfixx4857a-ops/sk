@@ -4,3 +4,4 @@ pycryptodome==3.21.0
 google-play-scraper
 httpx==0.28.1
 protobuf_decoder
+protobuf==5.29.3
